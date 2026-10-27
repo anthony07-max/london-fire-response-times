@@ -1,0 +1,64 @@
+{
+  "period": "2024-01-01 to 2026-09-30",
+  "incidents": 385142,
+  "incidents_with_attendance_time": 365063,
+  "mean_first_pump_mins": 5.49,
+  "median_first_pump_mins": 5.17,
+  "pct_first_pump_within_6": 66.6,
+  "pct_first_pump_within_10": 95.8,
+  "mean_second_pump_mins": 6.87,
+  "fastest_borough": {
+    "name": "Kensington And Chelsea",
+    "mean_mins": 4.64,
+    "pct_within_6": 81.48
+  },
+  "slowest_borough": {
+    "name": "Hillingdon",
+    "mean_mins": 6.47,
+    "pct_within_6": 46.73
+  },
+  "boroughs_average_over_6": [
+    "Richmond Upon Thames",
+    "Redbridge",
+    "Enfield",
+    "Bromley",
+    "Havering",
+    "Hillingdon"
+  ],
+  "slowest_hour": {
+    "hour": 15,
+    "mean_mins": 5.78
+  },
+  "fastest_hour": {
+    "hour": 22,
+    "mean_mins": 5.09
+  },
+  "own_ground_mean_mins": 4.9,
+  "other_ground_mean_mins": 6.95,
+  "pct_first_pump_from_other_station": 28.7,
+  "pct_false_alarm": 45.6,
+  "pct_afa": 35.2,
+  "false_alarm_notional_cost_m": 83.8,
+  "fire_pct": 13.8,
+  "busiest_month": {
+    "month": "2026-07",
+    "incidents": 13786,
+    "mean_mins": 5.92
+  },
+  "monthly_corr_volume_vs_time": 0.85,
+  "model": {
+    "train": "Jan 2024 to Dec 2025",
+    "test": "Jan to Sep 2026",
+    "n_train": 258115,
+    "n_test": 106948,
+    "mae_london_median_baseline_mins": 1.739,
+    "mae_station_median_baseline_mins": 1.681,
+    "mae_gradient_boosting_mins": 1.453,
+    "improvement_vs_station_baseline_pct": 13.6,
+    "top_features": [
+      "IncidentStationGround",
+      "Northing_rounded",
+      "Easting_rounded"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+.venv/
+venv/
+data/raw/
+data/processed/incidents_clean.csv.gz
+__pycache__/
+*.pyc
+.DS_Store

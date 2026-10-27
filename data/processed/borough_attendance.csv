@@ -1,0 +1,34 @@
+Borough,mean_mins,incidents,pct_within_6
+Kensington And Chelsea,4.64,12004,81.48
+Lambeth,4.75,16149,80.1
+Tower Hamlets,4.87,15251,78.28
+City Of London,4.94,2794,78.45
+Hammersmith And Fulham,5.09,10187,75.74
+Southwark,5.1,15763,73.42
+Islington,5.14,12213,74.9
+Hackney,5.16,13932,74.25
+Wandsworth,5.19,11635,73.0
+Camden,5.21,15281,72.0
+Lewisham,5.27,13699,68.24
+Westminster,5.27,23312,72.96
+Croydon,5.36,15276,68.96
+Sutton,5.41,7010,68.12
+Waltham Forest,5.43,10070,67.9
+Greenwich,5.48,11796,66.36
+Newham,5.5,12083,66.52
+Haringey,5.54,10828,65.04
+Merton,5.55,6181,65.31
+Kingston Upon Thames,5.76,4668,62.08
+Barnet,5.78,13245,61.79
+Ealing,5.83,12730,58.76
+Hounslow,5.89,9248,58.87
+Harrow,5.9,6753,59.07
+Brent,5.93,12118,57.43
+Bexley,5.94,7501,56.17
+Barking And Dagenham,5.95,7479,58.11
+Richmond Upon Thames,6.01,5600,54.34
+Redbridge,6.1,8374,54.86
+Enfield,6.21,10383,53.96
+Bromley,6.23,10889,50.75
+Havering,6.29,8664,53.91
+Hillingdon,6.47,11947,46.73
